@@ -1,8 +1,3 @@
-### Article Overview
-This document serves as an operational guide for aura_canvas. aura_canvas is an open-source, visual website builder designed specifically for indie developers and creators. No external databases, no complex setup—just one-click export of clean, production-ready HTML code. Making web design simple, efficient, and affordable.
-
-**Created time: January 29, 2026**
-
 ### Operating Procedure
 Search for the Live Server extension in VS Code, then right-click editor.html.
 <img width="auto" height="auto" alt="QQ_1769651304493" src="https://github.com/user-attachments/assets/ffa8e659-5399-400b-bbdb-8f1c63e89315" />
