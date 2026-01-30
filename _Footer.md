@@ -1,1 +1,2 @@
-[# Aura_canvas Tally Sheet Syc Guide](https://github.com/welegent2010/aura_canva/wiki/Aura_canvas-CMS-Syc-Guide)This IS The End Page.
+[# Aura_canvas T CMS Syc Guide](https://github.com/welegent2010/aura_canva/wiki/Aura_canvas-CMS-Syc-Guide)This IS The End Page.
+[Aura_canvas ally Sheet](https://github.com/welegent2010/aura_canva/wiki/%23-Aura_canvas-Tally-Sheet-Syc-Guide)
