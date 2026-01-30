@@ -11,7 +11,7 @@ Import the HTML file saved by aura.build that requires modification.
 <img width="944" height="144" alt="QQ_1769651511626" src="https://github.com/user-attachments/assets/158b5a93-e1f2-4585-b988-86f5e76796c1" />
 
 Display the results of the import
-<img width="1907" height="912" alt="QQ_1769651585843" src="https://github.com/user-attachments/assets/952171ae-7471-49a4-a64e-d5fa644422ff" />
+<img width="auto" height="auto" alt="QQ_1769651585843" src="https://github.com/user-attachments/assets/952171ae-7471-49a4-a64e-d5fa644422ff" />
 
 Text, images, and suggestions should be edited within Aura. 
 
