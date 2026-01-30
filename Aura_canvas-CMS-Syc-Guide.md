@@ -5,7 +5,7 @@ This document serves as an operational guide for aura_canvas. aura_canvas is an 
 
 ### Operating Procedure
 Search for the Live Server extension in VS Code, then right-click editor.html.
-<img width="1200" height="800" alt="QQ_1769651304493" src="https://github.com/user-attachments/assets/60000ece-a804-4d55-b535-d4ffe4d0964a" />
+<img width="720" height="565" alt="QQ_1769651304493" src="https://github.com/user-attachments/assets/ffa8e659-5399-400b-bbdb-8f1c63e89315" />
 
 Import the HTML file saved by aura.build that requires modification.
 <img width="944" height="144" alt="QQ_1769651511626" src="https://github.com/user-attachments/assets/158b5a93-e1f2-4585-b988-86f5e76796c1" />
