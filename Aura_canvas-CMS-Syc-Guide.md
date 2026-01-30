@@ -20,8 +20,7 @@ The Aura_Canvas feature handles CMS and table insertion and adjustments.
 ### CMS Preparation
 
 1. Upload images to Google Drive
-<img width="1257" height="616" alt="QQ_1769651750631" src="https://github.com/user-attachments/assets/96585792-90a0-4fb9-a3b1-d43d5dcfb6c1" />
-_1769651750631.png)
+<img width="auto" height="auto" alt="QQ_1769651750631" src="https://github.com/user-attachments/assets/96585792-90a0-4fb9-a3b1-d43d5dcfb6c1" />
 
 2. After uploading images, ensure the “Share and Obtain Link” feature grants full permissions.
 <img width="572" height="452" alt="QQ_1769651948099" src="https://github.com/user-attachments/assets/a77646fc-0177-468e-9908-f21693e54c9b" />
