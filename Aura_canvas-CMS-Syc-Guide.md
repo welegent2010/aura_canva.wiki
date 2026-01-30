@@ -1,7 +1,8 @@
-# Aura_canvas CMS Syc Guide
+### Article Overview
+This document serves as an operational guide for aura_canvas. aura_canvas is an open-source, visual website builder designed specifically for indie developers and creators. No external databases, no complex setup—just one-click export of clean, production-ready HTML code. Making web design simple, efficient, and affordable.
 
 Created time: January 29, 2026
-
+### Operating Procedure
 Search for the Live Server extension in VS Code, then right-click editor.html.
 <img width="807" height="565" alt="QQ_1769651304493" src="https://github.com/user-attachments/assets/60000ece-a804-4d55-b535-d4ffe4d0964a" />
 
